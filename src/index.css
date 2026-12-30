@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --bg-midnight: #05070D;
+  --bg-obsidian: #090D18;
+  --accent-cobalt: #0047FF;
+  --accent-neon: #2563FF;
+  --accent-ice: #8AB4FF;
+  --text-white: #F5F7FF;
+  --text-muted: #929BB0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #05070D;
+  color: #F5F7FF;
+  overflow-x: hidden;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom futuristic scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #05070D;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 255, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 255, 0.55);
+}
+
+/* Glassmorphism & Glow utilities */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(13, 19, 36, 0.78), rgba(9, 13, 24, 0.92));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(138, 180, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.glass-panel-hover {
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(37, 99, 255, 0.45);
+  box-shadow: 0 12px 36px rgba(0, 71, 255, 0.16), inset 0 1px 0 rgba(138, 180, 255, 0.12);
+}
+
+.blue-glow-btn {
+  background: linear-gradient(135deg, #0047FF 0%, #2563FF 100%);
+  box-shadow: 0 0 20px rgba(0, 71, 255, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.2s ease;
+}
+
+.blue-glow-btn:hover:not(:disabled) {
+  box-shadow: 0 0 28px rgba(37, 99, 255, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.blue-glow-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.ambient-grid {
+  background-image:
+    linear-gradient(to right, rgba(138, 180, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(138, 180, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
